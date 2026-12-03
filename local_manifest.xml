@@ -4,13 +4,13 @@
   <remote name="gl" fetch="https://gitlab.com" />
 
   <!-- Device Tree -->
-  <project name="mt6833-dev-transsion/android_device_tecno_LH8n" path="device/tecno/LH8n" remote="gh" revision="los232-test" />
+  <project name="mt6833-dev-transsion/android_device_tecno_LH8n" path="device/tecno/LH8n" remote="gh" revision="lineage-23.2" />
 
   <!-- Vendor Tree -->
   <project name="mt6833-dev-transsion/vendor_tecno_LH8n" path="vendor/tecno/LH8n" remote="gh" revision="lineage-23.2" />
 
   <!-- Kernel Tree -->
-  <project name="mt6833-dev-transsion/android_kernel_tecno_LH8n" path="device/tecno/LH8n-kernel" remote="gh" revision="main" />
+  <project name="mt6833-dev-transsion/android_kernel_tecno_LH8n" path="device/tecno/LH8n-kernel" remote="gh" revision="test" />
 
   <!-- Sepolicy -->
   <project name="crdroidandroid/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="16.0" />
